@@ -1,0 +1,12 @@
+--- a/modules/api/php/module.class.inc
++++ b/modules/api/php/module.class.inc
+@@ -109,6 +109,9 @@
+         case 'projects':
+             $handler = new \LORIS\api\Endpoints\Projects($this->loris);
+             break;
++        case 'stats':
++            $handler = new \LORIS\api\Endpoints\Stats($this->loris);
++            break;
+         case 'sites':
+             $handler = new \LORIS\api\Endpoints\Sites($this->loris);
+             break;
